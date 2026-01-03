@@ -9,7 +9,7 @@ import java.util.Map;
 @Service
 public class ParsingService {
 
-    public Map<String , Object> parsePgn(String pgnMoves) {
-
-    }
+//    public Map<String , Object> parsePgn(String pgnMoves) {
+//
+//    }
 }
